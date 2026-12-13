@@ -1,0 +1,10 @@
+210417|Salma Idrissi|Building 7|6
+220135|Ahmed Alami|Building 2|4
+230512|Yasmine Benali|Building 3|0
+210988|Omar Tazi|Building 7|10
+220764|Imane Chraibi|Building 5|2
+230221|Youssef El Fassi|Building 2|8
+210356|Nadia Ait-Ali|Building 3|5
+220689|Karim Bennani|Building 5|1
+230847|Sara Lahlou|Building 7|12
+210173|Mehdi Ouazzani|Building 2|3
